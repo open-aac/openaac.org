@@ -17,6 +17,7 @@ bg: 4
   }
   .nominee {
     display: inline-block;
+    vertical-align: top;
     padding: 5px 10px;
     border: 1px solid #aaa;
     border-radius: 10px;
@@ -29,6 +30,20 @@ bg: 4
   .nominee h4 {
     overflow-wrap: break-word;
     word-break: keep-all;
+  }
+  .nominees:not(.expanded) .nominee:not(.winner) {
+    height: 210px;
+    box-sizing: border-box;
+  }
+  .nominees:not(.expanded) .nominee:not(.winner) h4 {
+    max-width: 190px;
+    margin: 0 auto;
+    max-height: 66px;
+    line-height: 22px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
   }
   .nominees.expanded .nominee h4:hover {
     text-decoration: underline;
@@ -46,6 +61,10 @@ bg: 4
     display: block;
     margin: 0 auto;
   }
+  .nominees:not(.expanded) .nominee:not(.winner) .img {
+    max-width: 190px;
+    height: 70px;
+  }
   .nominee .photo {
     height: 120px;
     max-width: 150px;
@@ -58,7 +77,6 @@ bg: 4
   }
   .nominee .sub {
     display: block;
-    height: 43px;
     color: #888;
     overflow: hidden;
     font-weight: normal;
@@ -66,6 +84,12 @@ bg: 4
     font-size: 13px;
     line-height: 14px;
     margin: 0 auto;
+  }
+  .nominees:not(.expanded) .nominee:not(.winner) .sub {
+    width: 100%;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
   .nominee .sub:after {
     display: block;
@@ -113,12 +137,14 @@ bg: 4
   }
   .nominees .nominee.runner-up {
     position: relative;
-    overflow: hidden;
+    overflow: visible;
     border-width: 3px;
     border-color: #014f9b;
+    padding-top: 20px;
   }
   .nominees.expanded .nominee.runner-up {
-    padding: 15px 20px 30px;
+    display: flow-root;
+    padding: 40px 20px 15px;
   }
   .nominees .nominee.runner-up:after {
     content: "RUNNER-UP";
@@ -126,23 +152,34 @@ bg: 4
     color: #fff;
     background: #014f9b;
     position: absolute;
-    bottom: 35px;
-    left: -35px;
-    width: 175px;
-    transform: rotate(45deg);
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    line-height: 20px;
     text-align: center;
   }
 
   .nominees.expanded .img, .nominees .nominee.winner .img { 
-    height: 110px;
+    height: 220px;
+    max-height: 220px;
+    max-width: 300px;
     float: left;
     margin-right: 10px;
   }
   .nominees.expanded .photo, .nominees .nominee.winner .photo { 
-    height: 200px;
-    width: 200px;
+    height: 400px;
+    width: 400px;
     float: left;
     margin-right: 10px;
+  }
+  .nominees.expanded .img, .nominees.expanded .nominee.winner .img {
+    float: none;
+    margin: 0 auto 15px;
+  }
+  .nominees.expanded .photo, .nominees.expanded .nominee.winner .photo {
+    float: none;
+    margin: 0 auto 15px;
   }
   .nominees.expanded h4, .nominees .nominee.winner h4 {
     font-size: 20px;
@@ -197,15 +234,13 @@ bg: 4
       max-width: 100%;
       margin-right: 0;
     }
-    .nominees.expanded .photo, .nominees .nominee.winner .photo { 
-      margin-left: 0;
+    .nominees .nominee.winner .photo { 
       float: none;
-      margin-bottom: 10px;
+      margin: 0 auto 10px;
     }
-    .nominees.expanded .img, .nominees .nominee.winner .img { 
-      margin-left: 0;
+    .nominees .nominee.winner .img { 
       float: none;
-      margin-bottom: 10px;
+      margin: 0 auto 10px;
       max-width: 100%;
     }
     .cta-button {
@@ -573,9 +608,12 @@ bg: 4
       </span>
     </div>
     <div class='nominee' data-rank='3'>
+      <a href="https://miyanour.com/" target='_blank'>
       <h4>TypingTalk AAC</h4>
+      <img src="/images/2026/knaac/typingtalk-icon.jpg" class='img' alt='' />
+      </a>
       <span class='sub'>
-        TypingTalk AAC is a text-based communication app nominated by the community this year.
+        TypingTalk AAC is developed by Samiya, an AAC user. TypingTalk AAC is a free assistive communication app for both Android and iOS
       </span>
     </div>
     <div class='nominee' data-rank='3'>
@@ -1235,5 +1273,32 @@ bg: 4
       }
     });
   })
+
+  var sizeNomineeBios = function() {
+    document.querySelectorAll('.nominees:not(.expanded) .nominee:not(.winner)').forEach(function(nom) {
+      var sub = nom.querySelector('.sub');
+      if(!sub) {
+        return;
+      }
+      var cs = getComputedStyle(nom);
+      var contentHeight = nom.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+      var used = 0;
+      nom.querySelectorAll('h4, .img').forEach(function(el) {
+        used += el.getBoundingClientRect().height;
+      });
+      var remaining = Math.max(0, contentHeight - used);
+      var lineHeight = parseFloat(getComputedStyle(sub).lineHeight) || 14;
+      var lines = Math.max(1, Math.floor(remaining / lineHeight));
+      sub.style.maxHeight = remaining + 'px';
+      sub.style.webkitLineClamp = lines;
+    });
+  };
+  sizeNomineeBios();
+  window.addEventListener('load', sizeNomineeBios);
+  var sizeNomineeBiosTimer;
+  window.addEventListener('resize', function() {
+    clearTimeout(sizeNomineeBiosTimer);
+    sizeNomineeBiosTimer = setTimeout(sizeNomineeBios, 150);
+  });
 </script>
 </content>
