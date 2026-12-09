@@ -294,7 +294,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f4e3.svg'/> AAC Advocate of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <h4>Chris Klein</h4>
       <img src="/images/2026/knaac/chrisklein.jpg" class='img' alt='' />
       <span class='sub'>
@@ -315,7 +315,7 @@ bg: 4
         Randi Brown is an SLP, AAC specialist, and lead SLP and Product Innovator for VoiceBridge AAC. In her work in Azle ISD, she has helped expand access to AAC for students with complex communication needs while supporting teachers and staff in increasing language exposure and AAC use throughout the school day.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <h4>The endever* corbin<br/>et al polycule</h4>
       <img src= "/images/2025/endever_corbin.jpg" class='img' alt='' />
       <span class='sub'>
@@ -328,7 +328,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f60e.svg'/> AAC Teen Self-Advocate of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <h4>Tristan</h4>
       <span class='sub'>
         Tristan is an AAC user and emerging self-advocate who shares his experiences and perspectives as a nonspeaking autistic teen. Through AAC community groups, publications, and ImpAACt Voices, Tristan has spoken about communication, connection, self-advocacy, and choosing his own goals.
@@ -340,7 +340,7 @@ bg: 4
         LJ is a dedicated teen advocate who uses AAC to promote inclusion, accessibility, and greater understanding of the experiences of students with disabilities. He has presented at national conferences including ATIA and ASHA, and serves as a PRC-Saltillo Ambassador advocating for greater representation of AAC users.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <h4>Sirish</h4>
       <span class='sub'>
         As a high school student, Sirish has taken the initiative to advocate for students with complex communication needs by designing and creating core communication boards for special education classrooms, including placemats that support communication during mealtimes.
@@ -352,7 +352,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f4f9.svg'/> AAC Presenter of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <h4>Lance McLemore</h4>
       <img src="/images/2026/knaac/lancemclemore.jpg" class='img' alt='' />
       <span class='sub'>
@@ -387,7 +387,7 @@ bg: 4
       Rachel Madel is a Los Angeles-based speech-language pathologist dedicated to coaching parents and professionals on the use of technology to support communication. Rachel presents both nationally and abroad on using technology and augmentative alternative communication (AAC) to support language development in children with a variety of diagnoses. She owns a private practice in Los Angeles, California where she specializes in the assessment and treatment of children who are using AAC.  Her work has been featured in Autism Parenting Magazine, Speech Science, Praactical AAC, Xceptional Ed, Teachers with Apps and ChildNEXUS. She is the founder of a digital media company that provides educational resources, therapy materials and training videos to help support parents and professionals of children with with complex communication needs. 
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <h4>Rachael Langley</h4>
       <img src= "/images/2026/knaac/rachellangley.jpg" class='img' alt='' />
       <span class='sub'>
@@ -414,18 +414,18 @@ bg: 4
         Dr. Benson-Goldberg's research advances important areas of AAC, including literacy, multimodal communication, access, and inclusive technology design. Her innovative work has used eye-tracking to explore literacy abilities and incorporated AAC users into technology design and evaluation.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <h4>Janice Light</h4>
       <img src="/images/2026/knaac/janice_light.webp" class='img' alt='' />
       <span class='sub'>
       Janice is an American academic who held the Hintz Family Endowed Chair in Children's Communicative Competence in the Department of Communication Sciences and Disorders at Pennsylvania State University. As a Distinguished Professor, she taught graduate courses and seminars in augmentative and alternative communication (AAC) and developed an internationally recognized research program in AAC.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <h4>Alyssa Hillary Zisk</h4>
-      <img src="/images/2026/knaac/alyssa_zisk.webp" class='img' alt='' />
+      <img src="/images/2026/knaac/AlyssaZisk.png" class='img' alt='' />
       <span class='sub'>
-      Alyssa is an Autistic part-time AAC user, using a variety of text-based tools. They are the AAC Research team lead at AssistiveWare, conducting AAC research both related and unrelated to their own AAC use and needs. Alyssa completed their PhD in neuroscience in May 2021, working on brain-computer interfaces for people with ALS. They are also one of the moderators of the Facebook group, Ask Me, I'm an AAC User, which earned a Service to the Self-Advocacy Movement Award from the Autistic Self-Advocacy Network in 2021. 
+      Alyssa's work continuously expands and breathes new life into the field of AAC. As a researcher, their work has pushed the field to reexamine its held assumptions. Their recent work includes <a href ="https://doi.org/10.1080/07434618.2025.2588563"> a research survey on AAC terminology</a>, and as an accomplished and skilled presenter delivered their keynote <a href = "https://www.assistiveware.com/blog/aac-users-deserve-more-than-crumbs">"AAC Users Deserve More Than Crumbs" </a> at ISAAC's Virtual Conference. A theme of Alyssa's work is connecting resources, highlighted by their involvement in the <a href = "https://autihub.org/en/aasp/">Autistic Autism Scholarship Project. </a>
       </span>
     </div>
   </div>
@@ -434,7 +434,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f5e8.svg'/> AAC Community Leader of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <h4>Chris Klein</h4>
       <img src="/images/2026/knaac/chrisklein.jpg" class='img' alt='' />
       <span class='sub'>
@@ -448,7 +448,7 @@ bg: 4
       Amanda Hartmann has been a Speech-Language Pathologist and an AAC enthusiast for over 25 years. She has helped many children who use AAC and the people that support them. She is passionate about connecting with and advocating for people who use AAC.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <h4>Caroline Gaddy</h4>
       <img src= "/images/2026/knaac/caroline_gaddy.png" class='img' alt='' />
     <span class='sub'>
@@ -488,7 +488,7 @@ bg: 4
         SmartBox's Grid 3 remains a widely used, feature-rich AAC and computer access software package from Smartbox, supporting symbol- and text-based communication alike.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
     <a href = "https://lampwflapp.com/" target=  "_blank">
       <h4>LAMP 3</h4>
       <img src="/images/2026/knaac/lamp-wfl-logo.svg" class='img' alt='' />
@@ -506,7 +506,7 @@ bg: 4
         Proloquo is AssistiveWare's comprehensive AAC app for iPad and iPhone, designed to grow with users from their first words through adulthood. It pairs an extensive, research-based vocabulary with features like Thinking Space for visualizing and organizing thoughts and Focus Mode for guiding attention without limiting access to vocabulary.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
     <a href= "https://touchchatapp.com/apps/touchchat-hd-aac" target= "_blank">
       <h4>TouchChat HD</h4>
       <img src= "/images/2026/knaac/touchchat.svg" class='img' alt='' />
@@ -521,7 +521,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f4ac.svg'/> Text-Centric AAC App of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
     <a href ="https://www.speechassistant.io/" target= "_blank">
       <h4>Speech Assistant AAC</h4>
       </a>
@@ -547,7 +547,7 @@ bg: 4
         Dialogue AAC is a text-based communication app designed to support efficient, personalized messaging for AAC users who communicate through text.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
     <a href = "https://www.assistiveware.com/products/proloquo4text" target= "_blank">
       <h4>Proloquo4Text</h4>
       <img src = "/images/2026/knaac/proloquotext.webp" class='img' alt='' />
@@ -562,7 +562,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f331.svg'/> Up-And-Coming AAC App of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
     <a href ="https://avazapp.com/products/avaz-aac-app/" target= "_blank">
       <h4>Avaz</h4>
       <img src="/images/2026/knaac/avaz-logo.png" class='img' alt='' />
@@ -580,7 +580,7 @@ bg: 4
         VoiceBridge is an exciting new AAC app created with language development and real-world AAC use in mind. It offers robust vocabulary and includes features that help support language development and track how AAC users communicate across different modalities.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <a href="https://www.talkwithbravo.com/#open-source" target='_blank'>
       <h4>Bravo</h4>
       <img src="/images/2026/knaac/bravo-logo.png" class='img' alt='' />
@@ -631,7 +631,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f31f.svg'/> Best New AAC Feature</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
     <a href = "https://bridgingvoice.org/ios-mirroring/" target= "_blank">
       <h4>Bridging Voice's iOS<br/>Mirroring & Control</h4>
       <img src="/images/2025/knaac/bridging-voice.png" class='img' alt='' />
@@ -664,13 +664,13 @@ bg: 4
         Smart Prompt is one of Smartbox's newer AI-assisted additions to the Grid 3 platform, aimed at helping AAC users generate messages more quickly.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
     <a href="https://smartboxaac.com/ukie/grid-software/" target= "_blank">
       <h4>Smartbox's AI Features</h4>
       <img src="/images/2026/knaac/grid3-logo.png" class='img' alt='' />
       </a>
       <span class='sub'>
-        Nominators praised Smartbox's thoughtful integration of AI features into the Grid 3 experience this year.
+        Although AI in AAC remains controversial, our nominators and voters feel Smartbox's AI features have been approached with appropriate nuance and care. 
       </span>
     </div>
   </div>
@@ -679,7 +679,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f91d.svg'/> AAC User Community of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <h4>Out & About</h4>
       <span class='sub'>
         For more than 25 years, Out & About has created opportunities for AAC users to build friendships, communicate, and participate together in real community settings, welcoming AAC users across ages, abilities, devices, and language systems. Now supported by The Nika Project, it continues to grow while remaining centered on friendship, belonging, and AAC-user leadership.
@@ -694,7 +694,7 @@ bg: 4
         USSAAC's AAC User Social Meetups create accessible opportunities for AAC users to connect, socialize, and build friendships outside of therapy. Virtual meetups remove geographic barriers, while activities such as AAC Family Game Nights create relaxed spaces for AAC users and families to connect
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <a href="https://www.facebook.com/groups/456220758119314/" target='_blank'>
       <h4>Ask me, I'm an<br/>AAC User</h4>
       </a>
@@ -717,13 +717,13 @@ bg: 4
         The QIAT Community is a nationwide grassroots group that includes hundreds of individuals who provide input into the ongoing process of identifying, disseminating, and implementing a set of widely applicable Quality Indicators for Assistive Technology Services in school settings
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <h4>AAC for the SLP</h4>
       <span class='sub'>
         A supportive facebook group for those who work with and evaluate individuals for AAC. 
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <a href="https://www.facebook.com/groups/676728011274573/" target='_blank'>
       <h4>Weave Chat AAC<br/>Community</h4>
       </a>
@@ -761,7 +761,7 @@ bg: 4
         @spinsandstomps is ran by Erin, a mother of an AAC user. Erin documents her family's day-to-day AAC and gestalt language processing journey, sharing how her daughter uses an AAC device alongside a total communication approach.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <a href="https://www.instagram.com/limpbroozkit/" target='_blank'>
       <h4>Brooke Eby</h4>
       <img src= "/images/2026/knaac/Brooke-Eby.jpg" class='img' alt='' />
@@ -770,7 +770,7 @@ bg: 4
         Brooke Eby unfortunately recently passed away at only 37 years old due to complications with ALS, but she accomplished so much in the short time that she had to do so. Brooke was a social media influencer and ALS advocate for the entire 4 years that she lived with this disease. She created and shared a magnitude of content related to AAC and ALS during this time, building up hundreds of thousands of followers across TikTok, Instagram, Facebook, and LinkedIn. In 2023, Brooke founded ALStogether, an online Slack community connecting people with ALS and caregivers, including a channel dedicated specifically to AAC discussions, connections, and resources. Her blogs, social media posts, and more will continue to help other AAC users and potential users for many years to come.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <a href="https://www.instagram.com/mariadeleonslp/" target='_blank'>
       <h4>Maria De Leon, M.S., CCC-SLP, BCS-AAC</h4>
       <img src= "/images/2026/knaac/maria_de_leon.jpg" class='img' alt='' />
@@ -785,7 +785,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f3eb.svg'/> AAC Training Resource of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <a href="https://www.angelman.org/stepping-into-aac/" target='_blank'>
       <h4>Stepping Into AAC</h4>
       <img src="/images/2024/stepping.jpeg" class='img' alt='' />
@@ -803,7 +803,7 @@ bg: 4
         Bridging Voice hosts free, monthly live trainings on AAC that are open to anyone, including clients, families, caregivers, and professionals. Professionals can earn a Professional Development Certificate for attending live, and every session is recorded and posted to the Bridging Voice website and YouTube channel for free, on-demand access.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <a href="https://aaclearningjourney.com" target='_blank'>
       <h4>AAC Learning Journey</h4>
       <img src="/images/2026/knaac/AACLearn.png" class='img' alt='' />
@@ -827,7 +827,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f310.svg'/> AAC Community Site of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <a href="https://omazingkidsllc.com/omazing-kids-aac-resource-links/" target='_blank'>
       <h4>OMazing Kids<br/>AAC Consulting</h4>
       <img src="/images/2024/knaac/omazing-kids.jpeg" class='img' alt='' />
@@ -845,7 +845,7 @@ bg: 4
         AACcessible is a community resource nominated this year for supporting accessible AAC information and education.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
     <a href ="https://communicationfirst.org/mission/" target= "_blank">
       <h4>Communication First</h4>
       <img src= "/images/2026/knaac/communicationfirst.png" class='img' alt='' />
@@ -860,7 +860,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f5a8.svg'/> Printable AAC Tool of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <a href="https://lessonpix.com/" target='_blank'>
       <h4>LessonPix Grid Books</h4>
       <img src="/images/2024/knaac/lessonpix.png" class='img' alt='' />
@@ -869,13 +869,13 @@ bg: 4
         LessonPix Grid Books provide a creative way to combine AAC, language, and literacy while maintaining access to communication vocabulary. They can be customized for individual users, interests, vocabulary, and instructional goals and incorporated into shared reading and interactive learning activities. LessonPix moves printable AAC beyond static communication boards, supporting commenting, answering questions, making choices, retelling, and other meaningful language interactions in an affordable, adaptable format.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
     <a href= "https://www.nerchat.com/" target= "_blank">
       <h4>Glint</h4>
       <img src="/images/2026/knaac/glint_only_logo_wide_v6_white.png" class='img' style='background: #14141e; padding: 8px; border-radius: 6px;' alt='' />
       </a>
       <span class='sub'>
-            Glint offers printable templates that can be generated quickly using AI. 
+            Glint offers printable templates that can be generated quickly, leveraging generative AI. 
       </span>
     </div>
     <div class='nominee' data-rank='3'>
@@ -911,7 +911,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f4cb.svg'/> AAC Assessment Tool of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <a href="https://www.tobiidynavox.com/products/dagg-3" target='_blank'>
       <h4>DAGG-3</h4>
       <img src="/images/2025/dagg3.png" class='img' alt='' />
@@ -920,7 +920,7 @@ bg: 4
         DAGG-3 provides a structured framework for assessing and supporting an individual’s development as an AAC communicator. DAGG-3 looks beyond device operation to consider broader areas of communicative competence and can help identify strengths, areas for growth, and meaningful intervention priorities. It is useful not only for assessment, but also for goal development and tracking progress over time, making it a practical tool for clinicians supporting AAC users.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <a href="https://www.communicationmatrix.org/" target='_blank'>
       <h4>Communication Matrix</h4>
       <img src="/images/2025/knaac/commmatrix.png" class='img' alt='' />
@@ -980,7 +980,7 @@ bg: 4
         Hunter's Voice is a creative example of AAC innovation originating directly from an AAC user. When Hunter's device stopped working, he drew a QWERTY keyboard on paper and communicated by pointing to letters, eventually inspiring wearable keyboard options. This solution reinforces the importance of having multiple ways to communicate. It is simple, portable, and provides an alternative when electronics are unavailable or impractical—most importantly, it grew directly from an AAC user identifying what worked for him.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
     <a href = "https://aaclanguagelab.com/resources/wordpower-manual-communication-boards-prc-saltillo" target= "_blank">
       <h4>PRC-Saltillo's<br/>Poster-size boards</h4>
       <img src="/images/2026/knaac/prcboard.png" class='img' alt='' />
@@ -989,7 +989,7 @@ bg: 4
         PRC-Saltillo's poster-size boards offer large-format, low-tech core vocabulary displays for classrooms and community spaces.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <h4>Flip Books by<br/>PRC-Saltillo</h4>
       <img src="/images/2025/knaac/saltillo-flip.jpg" class='img' alt='' />
       <span class='sub'>
@@ -1002,7 +1002,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f50a.svg'/> Mid-Tech AAC Product of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <a href="https://www.attainmentcompany.com/gotalk-20-lite-touch" target='_blank'>
       <h4>GoTalk Lite<br/>Touch devices</h4>
       <img src="/images/2026/knaac/gotalk_20_lite_touch.jpg" class='img' alt='' />
@@ -1020,7 +1020,7 @@ bg: 4
         TalkingBrix is a modular, light-tech AAC product nominated by the community this year.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
     <a href= "https://quicktalkerfreestyle.com/" target= "_blank" alt=''>
       <h4>QuickTalker</h4>
       <img src= "/images/2026/knaac/quicktalker.png" class='img' alt='' />
@@ -1045,7 +1045,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f6a8.svg'/> Alternative Access Product of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <a href="https://www.controlbionics.com/neuronode" target='_blank'>
       <h4>Control Bionics Trilogy</h4>
       <img src="/images/2026/knaac/controlbionics-logo.png" class='img' alt='' />
@@ -1067,7 +1067,7 @@ bg: 4
         BigBlu KinderBoard is a large-key computer keyboard that can assist children with vision or motor-skill impairment, and is an excellent first keyboard for any child. Big Blu KinderBoard has big 1-in/2.5-cm oversized keys and large, bold, easy-to-read numbers and letters. The BigBlu KinderBoard features color-coded consonants, vowels, numbers and punctuation marks to help pre-school children learn their character sets
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <h4>PODD auditory<br/>only template</h4>
       <span class='sub'>
         This template adapts the PODD communication system for AAC users who rely on auditory scanning rather than visual access.
@@ -1086,7 +1086,7 @@ bg: 4
         Global Symbols is expanding what symbol-based AAC can look like across languages, cultures, and communities, with a collaborative, open-access approach and exploration of AI-supported symbol generation offering exciting possibilities for greater personalization and representation.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
       <a href="https://www.tobiidynavox.com/" target='_blank'>
       <h4>PCS</h4>
       <img src="/images/2026/knaac/tobiidynavox-logo.png" class='img' alt='' />
@@ -1095,7 +1095,7 @@ bg: 4
         PCS (Picture Communication Symbols) is one of the most widely used AAC symbol sets, developed and maintained by Tobii Dynavox.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
     <a href= "https://aacil.neocities.org/" target= "_blank">
       <h4>AACIL (AAC Image<br/>Library)</h4>
       </a>
@@ -1113,7 +1113,7 @@ bg: 4
         OpenSymbols is an open-access symbol library that aggregates multiple free and open symbol sets for use in AAC systems.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
     <a href= "https://lessonpix.com" target= "_blank">
       <h4>LessonPix</h4>
       <img src= "/images/2024/knaac/lessonpix.png" class='img' alt='' />
@@ -1128,7 +1128,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f4c4.svg'/> AAC Vocabulary of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
     <a href = "https://www.prc-saltillo.com/wordpower" target= "_blank">
       <h4>WordPower</h4>
       <img src="/images/2026/knaac/prc-saltillo-logo.png" class='img' alt='' />
@@ -1146,11 +1146,11 @@ bg: 4
         Avaz's Step Up vocabulary has been nominated on account of both the strength of the vocabulary and the team's commitment to continued improvement, providing robust core and fringe vocabulary designed to support increasingly flexible, generative communication.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
-      <h4>Proloquo</h4>
+    <div class='nominee' data-rank='2'>
+      <h4>Proloquo Crescendo</h4>
       <img src="/images/2026/knaac/proloquo-logo.png" class='img' alt='' />
       <span class='sub'>
-        Proloquo's vocabulary is built on years of research and data from over 10,000 AAC users, supporting language growth from first words through adulthood while remaining easy to pick up and use right away.
+        Proloquo's Crescendo vocabulary is built on years of research and data from over 10,000 AAC users, supporting language growth from first words through adulthood while remaining easy to pick up and use right away.
       </span>
     </div>
     <div class='nominee' data-rank='3'>
@@ -1184,7 +1184,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f6a9.svg'/> Vendor AAC Blog of the Year</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='2'>
     <a href ="https://www.assistiveware.com/blog" target= "_blank">
       <h4>AssistiveWare</h4>
       <img src="/images/2024/assistiveware.svg" class='img' alt='' />
@@ -1193,7 +1193,7 @@ bg: 4
         The AssistiveWare Blog sets the standard for vendor AAC content. It goes well beyond product information, addressing communication autonomy, language development, AAC implementation, partner strategies, and common misconceptions. We value its commitment to centering AAC-user perspectives and making complex concepts accessible without oversimplifying them.
       </span>
     </div>
-    <div class='nominee' data-rank='3'>
+    <div class='nominee' data-rank='1'>
       <a href="https://www.project-core.com/professional-development-modules/" target='_blank'>
       <h4>PrAACtical AAC</h4>
       <img src="/images/2024/praactical.webp" class='img' alt='' />
@@ -1208,6 +1208,43 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f3c6.svg'/> Lifetime Achievement (Judges' Selection)</h3>
   <div class='nominees'>
+    <div class='nominee' data-rank='1'>
+      <h4>Amy Goldman</h4>
+      <span class='sub'>
+        <p>
+        "Amy is a visionary and serves as an invaluable ally and advocate of and with children and adults who rely on AAC to express ourselves and live life to the fullest."- Bob Williams
+        </p>
+        <p>
+        Amy is the Past-President of the US Society for Augmentative and Alternative Communication (USSAAC), where she is also active in USSAAC's Disaster Relief Committee. She is the co-coordinator for the AAC strand for the Assistive Technology Industry Association (ATIA) as well as its continuing education content consultant. She is a member of the Board of Directors of the National Council of State Boards in Speech-Language Pathology and Audiology and past chair of the steering committee of the American Speech-Language-Hearing Association's (ASHA) Special Interest Group on AAC.
+        </p>
+      </span>
+    </div>
+    <div class='nominee' data-rank='1'>
+      <h4>Bob Williams</h4>
+      <span class='sub'>
+      <p>
+      “I have a vivid memory of the moment I first became aware of Bob Williams and his work. I was in fourth grade, we were tasked to research and do a report on a public figure whose work has had a personal impact on our lives. I was born in 1989, almost exactly a year before the ADA was passed. I grew up in a time of rapid structural change for Disabled students, for Disabled People in general. Although I was a child, it was clearly impressed on me that these were extremely new circumstances - with the ADA, alongside rapid advances in technology, there was a wealth of resources available to me that otherwise wouldn’t have been there a few years earlier.
+      </p>
+      <p>
+      This sudden deluge of resource availability shaped my relationship with technology and electronics. Namely, the early days of AAC tech were very experimental. It was weird, it was wonky - the possibilities were only starting to unravel. The feeling of being in the middle of an unexplored, brand new technological landscape with everyone sharing ideas and resources, trying new things and collaborating with each other, is a feeling I’m continuously chasing. 
+      </p>
+      <p>
+      Of course, Bob wasn’t alone in his work, as he would happily remind you. Like all important work, it came to pass through the coordinated efforts of several people all acting at once towards a common goal. As a fourth grader with cerebral palsy writing a school report, though, it was monumental to see someone who was like me doing that kind of massively influential work for the betterment of social progress. It broadened my perspective of what’s possible, of what I should aim for.“
+     </p>
+     <p> 
+      Sasha Ell, Director of Operations
+    </p>
+    <p>
+      “Bob is one of the greatest AAC Communicators in history. He did everything that a person can do. He is my hero.”
+    </p>
+    <p>
+      Mike Hipple, Project Manager
+    </p>
+    <p>
+      It is an absolute honor and privilege for all of us at OpenAAC to express our gratitude and appreciation for Bob Williams, and his work that enabled us to grow up with proper support. 
+    </p>
+      </span>
+    </div>
   </div>
 </div>
 
