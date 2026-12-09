@@ -1216,7 +1216,7 @@ bg: 4
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f3c6.svg'/> Lifetime Achievement (Judges' Selection)</h3>
   <div class='nominees'>
-    <div class='nominee' data-rank='1'>
+    <div class='nominee' data-rank='1' data-first='true'>
       <h4>Amy Goldman</h4>
       <span class='sub'>
       <blockquote>
@@ -1261,6 +1261,17 @@ bg: 4
     </div>
   </div>
 </div>
+<!--
+<div>
+  <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/2b50.svg'/> Special Mention</h3>
+  <div class='nominees'>
+    <div class='nominee' data-rank='1'>
+      <h4>Assistive Technology Team for Loudoun County Public Schools</h4>
+    </div>
+  </div>
+</div>
+-->
+
 
 <div style='width: 400px; margin: 0 auto; max-width: 100%;'>
   <a href="/donate" class="button fit special" style='font-size: 20px; height: 90px; line-height: 25px; padding: 20px 10px;'>Donate to<br/>OpenAAC</a>
@@ -1311,6 +1322,10 @@ bg: 4
     list = list.sort(function(a, b) {
       if(a.final_rank != b.final_rank) {
         return a.final_rank - b.final_rank;
+      }
+      var aFirst = a.hasAttribute('data-first'), bFirst = b.hasAttribute('data-first');
+      if(aFirst != bFirst) {
+        return aFirst ? -1 : 1;
       }
       return Math.random() - 0.5;
     });
