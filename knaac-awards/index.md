@@ -97,6 +97,7 @@ bg: 5
   <ul>
     <li><a href="2024">Nominees and Selections from 2024</a></li>
     <li><a href="2025">Nominees and Selections from 2025</a></li>
+    <li><a href="2026">Nominees and Selections from 2026</a></li>
   </ul>
 </p>
 
