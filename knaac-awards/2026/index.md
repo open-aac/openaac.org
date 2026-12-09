@@ -91,6 +91,14 @@ bg: 4
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
+  .nominee .sub a {
+    color: #0000ee;
+    text-decoration: underline;
+    border-bottom: none;
+  }
+  .nominee .sub a:visited {
+    color: #551a8b;
+  }
   .nominee .sub:after {
     display: block;
     clear: both;
@@ -1211,9 +1219,11 @@ bg: 4
     <div class='nominee' data-rank='1'>
       <h4>Amy Goldman</h4>
       <span class='sub'>
+      <blockquote>
         <p>
         "Amy is a visionary and serves as an invaluable ally and advocate of and with children and adults who rely on AAC to express ourselves and live life to the fullest."- Bob Williams
         </p>
+        </blockquote>
         <p>
         Amy is the Past-President of the US Society for Augmentative and Alternative Communication (USSAAC), where she is also active in USSAAC's Disaster Relief Committee. She is the co-coordinator for the AAC strand for the Assistive Technology Industry Association (ATIA) as well as its continuing education content consultant. She is a member of the Board of Directors of the National Council of State Boards in Speech-Language Pathology and Audiology and past chair of the steering committee of the American Speech-Language-Hearing Association's (ASHA) Special Interest Group on AAC.
         </p>
@@ -1222,6 +1232,7 @@ bg: 4
     <div class='nominee' data-rank='1'>
       <h4>Bob Williams</h4>
       <span class='sub'>
+      <blockquote>
       <p>
       “I have a vivid memory of the moment I first became aware of Bob Williams and his work. I was in fourth grade, we were tasked to research and do a report on a public figure whose work has had a personal impact on our lives. I was born in 1989, almost exactly a year before the ADA was passed. I grew up in a time of rapid structural change for Disabled students, for Disabled People in general. Although I was a child, it was clearly impressed on me that these were extremely new circumstances - with the ADA, alongside rapid advances in technology, there was a wealth of resources available to me that otherwise wouldn’t have been there a few years earlier.
       </p>
@@ -1232,14 +1243,17 @@ bg: 4
       Of course, Bob wasn’t alone in his work, as he would happily remind you. Like all important work, it came to pass through the coordinated efforts of several people all acting at once towards a common goal. As a fourth grader with cerebral palsy writing a school report, though, it was monumental to see someone who was like me doing that kind of massively influential work for the betterment of social progress. It broadened my perspective of what’s possible, of what I should aim for.“
      </p>
      <p> 
-      Sasha Ell, Director of Operations
+      - Sasha Ell, Director of Operations
     </p>
+    </blockquote>
+    <blockquote>
     <p>
       “Bob is one of the greatest AAC Communicators in history. He did everything that a person can do. He is my hero.”
     </p>
     <p>
-      Mike Hipple, Project Manager
+      - Mike Hipple, Project Manager
     </p>
+    </blockquote>
     <p>
       It is an absolute honor and privilege for all of us at OpenAAC to express our gratitude and appreciation for Bob Williams, and his work that enabled us to grow up with proper support. 
     </p>
@@ -1272,6 +1286,7 @@ bg: 4
         h3.classList.remove('expanded');
       }
     }
+    sizeNomineeBios();
   };
   document.querySelectorAll('h3').forEach(function(h3) {
     var list = h3.parentNode.querySelector('.nominees');
@@ -1312,6 +1327,10 @@ bg: 4
   })
 
   var sizeNomineeBios = function() {
+    document.querySelectorAll('.nominees.expanded .sub, .nominee.winner .sub').forEach(function(sub) {
+      sub.style.maxHeight = '';
+      sub.style.webkitLineClamp = '';
+    });
     document.querySelectorAll('.nominees:not(.expanded) .nominee:not(.winner)').forEach(function(nom) {
       var sub = nom.querySelector('.sub');
       if(!sub) {
