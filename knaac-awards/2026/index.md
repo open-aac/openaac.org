@@ -1218,6 +1218,7 @@ bg: 4
   <div class='nominees'>
     <div class='nominee' data-rank='1' data-first='true'>
       <h4>Amy Goldman</h4>
+      <img src="/images/2026/knaac/amy_goldman.png" class='img' alt='' />
       <span class='sub'>
       <blockquote>
         <p>
@@ -1231,6 +1232,7 @@ bg: 4
     </div>
     <div class='nominee' data-rank='1'>
       <h4>Bob Williams</h4>
+      <img src="/images/2026/knaac/Bob_Williams.jpeg" class='img' alt='' />
       <span class='sub'>
       <blockquote>
       <p>
