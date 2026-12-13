@@ -1,6 +1,6 @@
 ---
 layout: post
-title: All Of Us: A Documentary Review
+title: "All Of Us: A Documentary Review"
 author: Mike Hipple
 include_nav: false
 description: A review of the documentary All Of Us and why inclusive education matters
