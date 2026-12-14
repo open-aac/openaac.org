@@ -1267,19 +1267,6 @@ bg: 4
   </div>
 </div>
 
-<div style='width: 400px; margin: 0 auto; max-width: 100%;'>
-  <a href="/donate" class="button fit special" style='font-size: 20px; height: 90px; line-height: 25px; padding: 20px 10px;'>Donate to<br/>OpenAAC</a>
-</div>
-
-<p>
-  Thank you for supporting the world of AAC! The knAAC
-  Awards are one of the important projects we host as
-  a non-profit in the AAC community. 
-  <a href="/donate">Please consider donating</a> to help
-  us continue funding this and other work to help
-  lift everyone in the world of AAC!
-</p>
-
 <div>
   <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/2b50.svg'/> Special Mention</h3>
   <div class='nominees'>
@@ -1296,6 +1283,19 @@ bg: 4
     </div>
   </div>
 </div>
+
+<div style='width: 400px; margin: 0 auto; max-width: 100%;'>
+  <a href="/donate" class="button fit special" style='font-size: 20px; height: 90px; line-height: 25px; padding: 20px 10px;'>Donate to<br/>OpenAAC</a>
+</div>
+
+<p>
+  Thank you for supporting the world of AAC! The knAAC
+  Awards are one of the important projects we host as
+  a non-profit in the AAC community. 
+  <a href="/donate">Please consider donating</a> to help
+  us continue funding this and other work to help
+  lift everyone in the world of AAC!
+</p>
 
 <script>
   var toggle = function(list) {
