@@ -143,6 +143,9 @@ bg: 4
     transform: rotate(45deg);
     text-align: center;
   }
+  .nominees .nominee.winner.special:after {
+    display: none;
+  }
   .nominees .nominee.runner-up {
     position: relative;
     overflow: visible;
@@ -1263,17 +1266,6 @@ bg: 4
     </div>
   </div>
 </div>
-<!--
-<div>
-  <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/2b50.svg'/> Special Mention</h3>
-  <div class='nominees'>
-    <div class='nominee' data-rank='1'>
-      <h4>Assistive Technology Team for Loudoun County Public Schools</h4>
-    </div>
-  </div>
-</div>
--->
-
 
 <div style='width: 400px; margin: 0 auto; max-width: 100%;'>
   <a href="/donate" class="button fit special" style='font-size: 20px; height: 90px; line-height: 25px; padding: 20px 10px;'>Donate to<br/>OpenAAC</a>
@@ -1287,6 +1279,23 @@ bg: 4
   us continue funding this and other work to help
   lift everyone in the world of AAC!
 </p>
+
+<div>
+  <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/2b50.svg'/> Special Mention</h3>
+  <div class='nominees'>
+    <div class='nominee winner special'>
+      <h4>Assistive Technology Team for Loudoun County Public Schools</h4>
+      <span class='sub'>
+        <p>
+          Open AAC would like to celebrate Loudoun County Public Schools' assistive technology team this year. The Loudoun County Public Schools (LCPS) Assistive Technology Team has spent more than two decades empowering educators to design equitable, accessible, and inclusive learning experiences through technology. From its earliest days to the present, the team has been a multidisciplinary group of facilitators bringing diverse expertise from speech-language pathology, special education, occupational therapy, and adapted physical education. Led by Assistive Technology Specialist Christopher Bugaj, the team created the Learning Language With Augmentative/Alternative Communication (LLWAAC) Initiative, which focuses on building a district-wide culture around teaching language using AAC to the masses. This includes equipping staff with modeling devices, facilitating a streamlined, collaborative consideration and selection experience, providing multimodal large-scale professional learning experiences to educators, families, and peers, and coaching communication partners to develop skills necessary to support students who are learning language with AAC.
+        </p>
+        <p>
+          The team includes nine Specialized Instructional Facilitators - Assistive Technology (known as SIF-ATs) who support 100 schools along with all administrative and support staff. Jennifer Dunstan, Jean Garrett, Stacy McBain, Benjamin Mertell, John Millar, Katie Robertson, Jayme Sanchez, Shawnda Saul, and Joyce Sharp work tirelessly to empower educators across the district (and beyond) to design and deliver experiences that help all students learn language with AAC.
+        </p>
+      </span>
+    </div>
+  </div>
+</div>
 
 <script>
   var toggle = function(list) {
