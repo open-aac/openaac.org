@@ -352,7 +352,7 @@ bg: 4
       </span>
     </div>
     <div class='nominee' data-rank='1'>
-      <h4>Sirish</h4>
+      <h4>Sirish Saride</h4>
       <span class='sub'>
         As a high school student, Sirish has taken the initiative to advocate for students with complex communication needs by designing and creating core communication boards for special education classrooms, including placemats that support communication during mealtimes.
       </span>
