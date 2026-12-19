@@ -337,7 +337,7 @@ bg: 4
 </div>
 
 <div>
-  <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f60e.svg'/> AAC Teen Self-Advocate of the Year</h3>
+  <h3><img src='https://d18vdu4p71yql0.cloudfront.net/libraries/twemoji/1f60e.svg'/> AAC Teen Advocate of the Year</h3>
   <div class='nominees'>
     <div class='nominee' data-rank='2'>
       <h4>Tristan</h4>
